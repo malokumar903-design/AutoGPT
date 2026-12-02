@@ -1,4 +1,15 @@
-<p align="center">
+docker run -d \
+  --name autogpt \
+  --restart unless-stopped \
+  --shm-size 2g \
+  --ulimit nofile=65536:65536 \
+  --log-driver json-file \
+  --log-opt max-size=50m \
+  --log-opt max-file=5 \
+  -p 127.0.0.1:3000:3000 \
+  -e AUTOGPT_PUBLIC_URL=http://localhost:3000 \
+  -v autogpt-data:/data \
+  significantgravitas/autogpt:latestp align="center">
   <a href="https://platform.agpt.co/signup?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=autogpt_readme&amp;utm_content=hero_banner">
     <img src="docs/content/imgs/readme/experts-team.webp" alt="AutoGPT: Your ambition. An AI team behind it. Meet Otto, Maria, Max, and Frankie." width="100%" />
   </a>
@@ -140,7 +151,7 @@ Experts can use skills and workflows to do their jobs. The visual builder lets y
 
 ## Build with us
 
-Explore the code, report a problem, or help improve AutoGPT.
+Explore the code, report a problem, or help improve Auto gpt.
 
 | Resource | Where to go |
 | --- | --- |
@@ -154,19 +165,19 @@ Explore the code, report a problem, or help improve AutoGPT.
 
 | Component | License | What it means |
 |---|---|---|
-| `autogpt_platform/` | [Polyform Shield](https://polyformproject.org/licenses/shield/1.0.0) | Free for personal and internal business use; cannot be sold as a competing hosted service |
+| `autogpt_platform/` | [Poly form Shield](https://polyformproject.org/licenses/shield/1.0.0) | Free for personal and internal business use; cannot be sold as a competing hosted service |
 | `classic/` and everything else | [MIT](LICENSE) | Permissive open-source use |
 
 ---
 
-## AutoGPT Classic
+## Auto gpt Classic
 
-Looking for the original standalone AutoGPT? Explore [Classic](classic/README.md), [Forge](classic/forge/README.md), or [agbenchmark](https://pypi.org/project/agbenchmark/).
+Looking for the original standalone Auto gpt? Explore [Classic](classic/README.md), [Forge](classic/forge/README.md), or [benchmark](https://pypi.org/project/agbenchmark/).
 
 ## Contributors
 
 <a href="https://github.com/Significant-Gravitas/AutoGPT/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Significant-Gravitas/AutoGPT&amp;max=1000&amp;columns=10" alt="AutoGPT contributors" />
+  <img src="https://contrib.rocks/image?repo=Significant-Gravitas/Auto gpt&amp;max=1000&amp;columns=10" alt="Auto gpt contributors" />
 </a>
 
 <p align="center">
@@ -183,4 +194,14 @@ Looking for the original standalone AutoGPT? Explore [Classic](classic/README.md
 [한국어](https://zdoc.app/ko/Significant-Gravitas/AutoGPT) |
 [Português](https://zdoc.app/pt/Significant-Gravitas/AutoGPT) |
 [Русский](https://zdoc.app/ru/Significant-Gravitas/AutoGPT) |
-[中文](https://zdoc.app/zh/Significant-Gravitas/AutoGPT)
+[中文](https://zdoc.app/zh/Significant-Gravitas/start 
+
+
+
+
+
+)
+email ID hack arna
+hai
+kumardamrudhar494@gmail.com password is not 
+mobile number is not 
